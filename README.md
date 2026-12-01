@@ -9,6 +9,10 @@ A thought experiment by Luke Nathan Hayes about Redlands encountering his connec
 **Website edition:** 1.1.0 · 19 October 2026  
 **Source document:** Version 4.0, with its earlier revision history retained.
 
+## Later related work
+
+This remains the October thought experiment and its preserved Version 4.0 source. [Redlands Civic Lab](https://auraofintelligence.github.io/redlands-mayoral-campaign/) is the separate later civic simulation and local research resource, not an active candidacy. [Australian Household Bill Check](https://auraofintelligence.github.io/household-bill-check/) is the November public contract and fee research tool linked from the ecosystem. These later connections do not revise the original document or announce a political campaign.
+
 ## Read
 
 - Open `index.html` for the opening and prominent HBOT and P4A routes.
