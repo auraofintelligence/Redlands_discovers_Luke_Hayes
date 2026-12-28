@@ -3,7 +3,7 @@
 Copyright (c) 2026 Luke Nathan Hayes / Strange But True / Aura of Intelligence.
 All rights reserved except as allowed below.
 
-This is a plain-language licence for strange-but-true.
+This is a plain-language licence for Redlands_discovers_Luke_Hayes.
 
 This is not an open-source licence. It is a public source licence: people can read, learn from and use the work personally, but commercial and corporate rights stay with Luke Nathan Hayes.
 
@@ -15,8 +15,8 @@ You may use a personal AI assistant to help read, explain or adapt the repo for 
 
 If you use or adapt the work, give clear credit:
 
-Based on strange-but-true by Luke Nathan Hayes / Strange But True / Aura of Intelligence.
-Original project: https://github.com/auraofintelligence/strange-but-true
+Based on Redlands_discovers_Luke_Hayes by Luke Nathan Hayes / Strange But True / Aura of Intelligence.
+Original project: https://github.com/auraofintelligence/Redlands_discovers_Luke_Hayes
 Used under the Strange But True Public Source Licence.
 
 ## 2. What You Cannot Do Without Permission
